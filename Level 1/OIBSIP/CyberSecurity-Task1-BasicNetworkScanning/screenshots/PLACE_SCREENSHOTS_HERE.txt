@@ -1,0 +1,1 @@
+Place your own Nmap terminal screenshots here (captured from your local VM only). Suggested names: 01-nmap-basic.png, 02-nmap-service-version.png, 03-nmap-os-detection.png. Do not use fabricated screenshots.

@@ -1,0 +1,546 @@
+OrderID,CustomerName,Gender,Age,OrderDate,City,ProductCategory,Quantity,UnitPrice,TotalAmount,PaymentMethod,Email
+ORD1316,Rahul Verma,M,25.0,13-Aug-2023,mumbai,Books,2.0,4999.0,9998.0,upi,rahul.verma16@example.com
+ORD1077,Anita Rao,F,28.0,30-May-2023,Delhi,ELECTRONICS,4.0,499.0,1996.0,credit card,anita.rao27@example.com
+ORD1360,Rahul Verma,Male,28.0,06-22-2023,chennai,ELECTRONICS,5.0,499.0,2495.0,Credit Card,rahul.verma10@example.com
+ORD1090,Priya Singh,Female,25.0,04-10-2024,Mumbai,home & kitchen,10.0,1999.0,19990.0,Cash,priya.singh40@example.com
+ORD1493,Rahul Verma,,30.0,28-Dec-2023,MUMBAI,home & kitchen,5.0,1999.0,9995.0,Net Banking,rahul.verma43@example.com
+ORD1209,Riya Gupta,FEMALE,-1.0,09-05-2023,Mumbai,Clothing,3.0,1499.0,4497.0,Cash,riya.gupta9@example.com
+ORD1176,Sneha Patel,Male,55.0,not_a_date,PUNE,ELECTRONICS,4.0,,,cash,sneha.patel26@example.com
+ORD1249,Anita Rao,male,28.0,07/01/2024,Mumbai,Clothing,5.0,299.0,1495.0,Debit Card,anita.rao49@example.com
+ORD1516,Priya Singh,FEMALE,35.0,2024-02-09,mumbai,,2.0,199.0,3980.0,UPI,priya.singh16@example.com
+ORD1426,Vikram Nair,Female,18.0,2024-03-13,Bangalore,Books,3.0,1499.0,4497.0,Net Banking,vikram.nair26@example.com
+ORD1006,Riya Gupta,,50.0,08-Nov-2023,chennai,Books,10.0,-50.0,-500.0,upi,invalid_email
+ORD1497,priya singh,Female,30.0,07-14-2023,MUMBAI,electronics,2.0,499.0,998.0,UPI,priya.singh47@example.com
+ORD1422,Vikram Nair,Female,,15/03/2024,chennai,Clothing,3.0,,,upi,vikram.nair22@example.com
+ORD1424,Priya Singh,Female,40.0,20-Sep-2023,,Electronics,5.0,199.0,995.0,Cash,priya.singh24@example.com
+ORD1482,Michael Lee,,35.0,06-12-2023,Chennai,Sports,4.0,999.0,3996.0,Net Banking,michael.lee32@example.com
+ORD1499,Amit Sharma,male,40.0,04-May-2024,delhi,clothing,1.0,499.0,499.0,UPI,amit.sharma49@example.com
+ORD1498,John Doe,Male,35.0,08-Jul-2023,PUNE,Home & Kitchen,5.0,199.0,995.0,Cash,john.doe48@example.com
+ORD1055,Riya Gupta,male,30.0,01-09-2023,Pune,Books,-2.0,9999.0,-19998.0,,invalid_email
+ORD1476,Amit Sharma,,40.0,09-Sep-2023,,Books,2.0,999.0,1998.0,credit card,amit.sharma26@example.com
+ORD1486,Vikram Nair,Male,35.0,04-26-2023,chennai,,1.0,-50.0,-50.0,,vikram.nair36@example.com
+ORD1072,Priya Singh,Male,30.0,2024-03-19,mumbai,Electronics,1.0,299.0,299.0,Credit Card,priya.singh22@example.com
+ORD1163,Amit  Sharma,,35.0,17/02/2024,chennai,Sports,2.0,299.0,598.0,Cash,amit..sharma13@example.com
+ORD1494,John Doe,Female,50.0,09-Aug-2023,MUMBAI,Books,3.0,1999.0,5997.0,upi,john.doe44@example.com
+ORD1174,priya singh,Female,35.0,2023-04-21,MUMBAI,,1.0,999.0,999.0,Net Banking,priya.singh24@example.com
+ORD1304,Anita Rao,Female,30.0,22-Sep-2023,PUNE,Books,2.0,1499.0,2998.0,,anita.rao4@example.com
+ORD1002,Amit  Sharma,Female,55.0,2023-12-27,Mumbai,ELECTRONICS,3.0,1499.0,4497.0,,amit..sharma2@example.com
+ORD1463,Sara Khan,MALE,28.0,05-Jun-2023,Mumbai,Electronics,,,,credit card,sara.khan13@example.com
+ORD1184,Amit Sharma,Female,22.0,19-Feb-2024,PUNE,Home & Kitchen,2.0,1999.0,3998.0,upi,amit.sharma34@example.com
+ORD1010,Amit  Sharma,female,28.0,2023-02-28,Delhi,,3.0,499.0,1497.0,credit card,amit..sharma10@example.com
+ORD1512,Riya Gupta,Female,28.0,02-28-2023,,electronics,1.0,299.0,299.0,cash,riya.gupta12@example.com
+ORD1070,Sara Khan,,35.0,14-Mar-2023,Bangalore,home & kitchen,1.0,1999.0,1999.0,credit card,sara.khan20@example.com
+ORD1398,Amit Sharma,Male,,16/02/2024,Delhi,Home & Kitchen,2.0,9999.0,19998.0,Credit Card,amit.sharma48@example.com
+ORD1079,Riya Gupta,F,45.0,16/04/2023,,clothing,3.0,999.0,2997.0,,riya.gupta29@example.com
+ORD1483,Sara Khan,male,18.0,2023-07-25,Mumbai,ELECTRONICS,2.0,999.0,-1998.0,upi,sara.khan33@example.com
+ORD1429,Michael Lee,Male,22.0,2023-02-15,MUMBAI,electronics,1.0,9999.0,9999.0,Credit Card,michael.lee29@example.com
+ORD1296,Vikram Nair,M,35.0,2024-02-05,chennai,Books,4.0,1499.0,5996.0,Net Banking,vikram.nair46@example.com
+ORD1210,Sneha Patel,female,50.0,2023-07-18,chennai,Electronics,5.0,199.0,995.0,cash,sneha.patel10@example.com
+ORD1431,Anita Rao,Female,35.0,02-13-2024,,home & kitchen,2.0,299.0,598.0,Net Banking,anita.rao31@example.com
+ORD1394,Amit  Sharma,Female,25.0,01-21-2023,Bengaluru,Books,1.0,1499.0,1499.0,Debit Card,amit..sharma44@example.com
+ORD1167,Priya Singh,FEMALE,30.0,28/12/2023,MUMBAI,ELECTRONICS,2.0,4999.0,-9998.0,upi,priya.singh17@example.com
+ORD1158,Vikram Nair,,30.0,22-Jan-2023,Bangalore,books,1.0,199.0,199.0,Debit Card,vikram.nair8@example.com
+ORD1367,Rahul Verma,F,30.0,09-06-2023,Bangalore,Clothing,100.0,,,UPI,rahul.verma17@example.com
+ORD1076,Sneha Patel,Male,25.0,18/10/2023,mumbai,Home & Kitchen,3.0,9999.0,29997.0,upi,sneha.patel26@example.com
+ORD1199,Riya Gupta,Female,28.0,09-Nov-2023,Chennai,books,1.0,199.0,199.0,Cash,riya.gupta49@example.com
+ORD1451,Sneha Patel,female,40.0,26-Dec-2023,delhi,clothing,2.0,299.0,598.0,Net Banking,sneha.patel1@example.com
+ORD1255,Anita Rao,Female,60.0,06/03/2024,delhi,,1.0,1499.0,1499.0,UPI,anita.rao5@example.com
+ORD1083,Sneha Patel,,35.0,05-Sep-2023,delhi,home & kitchen,4.0,299.0,1196.0,upi,sneha.patel33@example.com
+ORD1137,Rahul Verma,,40.0,11-10-2023,chennai,clothing,1.0,199.0,199.0,upi,rahul.verma37@example.com
+ORD1473,Michael Lee,Male,200.0,,delhi,Electronics,1.0,999.0,999.0,Credit Card,michael.lee23@example.com
+ORD1155,Sneha Patel,male,50.0,01/02/2024,Pune,clothing,1.0,499.0,499.0,Debit Card,sneha.patel5@example.com
+ORD1030,priya singh,Female,45.0,12-31-2023,Pune,Sports,2.0,999.0,1998.0,Credit Card,priya.singh30@example.com
+ORD1517,Sneha Patel,Male,35.0,08-05-2023,mumbai,Electronics,2.0,1999.0,39980.0,Net Banking,sneha.patel17@example.com
+ORD1284,priya singh,Male,22.0,2023-09-12,Mumbai,,1.0,499.0,4990.0,Debit Card,priya.singh34@example.com
+ORD1324,Rahul Verma,Male,22.0,2024-04-18,PUNE,Home & Kitchen,1.0,1499.0,1499.0,,rahul.verma24@example.com
+ORD1440,Amit  Sharma,female,30.0,08-Jan-2024,Pune,books,5.0,999.0,4995.0,Net Banking,amit..sharma40@example.com
+ORD1172,priya singh,Female,40.0,12-Jan-2024,mumbai,home & kitchen,10.0,499.0,4990.0,Cash,priya.singh22@example.com
+ORD1009,Amit  Sharma,MALE,35.0,01-01-2023,Delhi,Clothing,3.0,4999.0,14997.0,credit card,amit..sharma9@example.com
+ORD1508,Amit Sharma,MALE,35.0,2023-07-09,,Books,5.0,1999.0,9995.0,credit card,amit.sharma8@example.com
+ORD1274,Amit Sharma,male,55.0,08-Sep-2023,MUMBAI,Electronics,1.0,299.0,299.0,Cash,amit.sharma24@example.com
+ORD1465,priya singh,M,35.0,31/03/2023,delhi,Clothing,2.0,,,Cash,priya.singh15@example.com
+ORD1341,Anita Rao,F,22.0,not_a_date,Pune,Home & Kitchen,4.0,1499.0,5996.0,credit card,anita.rao41@example.com
+ORD1390,Priya Singh,,28.0,04-21-2023,,Home & Kitchen,1.0,-50.0,-50.0,Net Banking,priya.singh40@example.com
+ORD1225,Anita Rao,F,18.0,2024-01-26,mumbai,Clothing,1.0,199.0,199.0,credit card,anita.rao25@example.com
+ORD1461,Rahul Verma,Male,18.0,2024-03-03,Bangalore,home & kitchen,2.0,9999.0,19998.0,upi,
+ORD1245,John Doe,,55.0,12/04/2023,mumbai,Books,1.0,199.0,199.0,,john.doe45@example.com
+ORD1084,Sara Khan,MALE,50.0,25/03/2023,PUNE,Home & Kitchen,1.0,499.0,499.0,Debit Card,sara.khan34@example.com
+ORD1073,Anita Rao,,35.0,21/09/2023,Bangalore,Home & Kitchen,3.0,299.0,897.0,UPI,anita.rao23@example.com
+ORD1185,Michael Lee,F,18.0,16/08/2023,,books,2.0,199.0,398.0,Net Banking,michael.lee35@example.com
+ORD1247,Priya Singh,,30.0,08-Oct-2023,Chennai,Electronics,1.0,1499.0,1499.0,,priya.singh47@example.com
+ORD1078,Priya Singh,Female,28.0,04-21-2024,Chennai,Electronics,2.0,1499.0,2998.0,UPI,priya.singh28@example.com
+ORD1377,Sneha Patel,MALE,28.0,,delhi,Sports,1.0,199.0,199.0,Cash,invalid_email
+ORD1148,Michael Lee,M,30.0,15/01/2024,MUMBAI,Clothing,1.0,1999.0,1999.0,credit card,michael.lee48@example.com
+ORD1354,priya singh,Female,55.0,2024-04-27,,Sports,3.0,1999.0,5997.0,,priya.singh4@example.com
+ORD1082,Riya Gupta,MALE,35.0,not_a_date,,Clothing,2.0,999.0,1998.0,credit card,riya.gupta32@example.com
+ORD1442,John Doe,Male,35.0,2024-04-15,Pune,electronics,2.0,,,credit card,john.doe42@example.com
+ORD1075,Riya Gupta,,22.0,05-10-2023,MUMBAI,ELECTRONICS,5.0,1499.0,7495.0,UPI,riya.gupta25@example.com
+ORD1228,Amit Sharma,,-1.0,2024-02-15,PUNE,Books,2.0,499.0,998.0,credit card,amit.sharma28@example.com
+ORD1218,Sara Khan,Male,45.0,06-18-2023,Bengaluru,electronics,2.0,1999.0,3998.0,Credit Card,sara.khan18@example.com
+ORD1068,Sneha Patel,Female,35.0,12/04/2023,Bangalore,ELECTRONICS,2.0,499.0,998.0,Credit Card,sneha.patel18@example.com
+ORD1180,priya singh,F,18.0,23-Jan-2024,Bengaluru,Home & Kitchen,2.0,1999.0,3998.0,credit card,invalid_email
+ORD1063,Vikram Nair,Female,25.0,06-09-2023,Bengaluru,,-2.0,199.0,-398.0,cash,vikram.nair13@example.com
+ORD1307,Sara Khan,M,22.0,05-27-2023,Pune,Electronics,1.0,499.0,499.0,Cash,sara.khan7@example.com
+ORD1104,Amit Sharma,M,28.0,31/01/2023,PUNE,ELECTRONICS,5.0,1499.0,7495.0,credit card,
+ORD1086,priya singh,male,45.0,14/05/2024,PUNE,home & kitchen,2.0,500000.0,1000000.0,UPI,priya.singh36@example.com
+ORD1030,priya singh,Female,45.0,12-31-2023,Pune,Sports,2.0,999.0,1998.0,Credit Card,priya.singh30@example.com
+ORD1033,Amit  Sharma,,55.0,2024-04-17,Bangalore,ELECTRONICS,1.0,199.0,199.0,cash,invalid_email
+ORD1500,Sneha Patel,M,30.0,2024-04-15,chennai,ELECTRONICS,1.0,1499.0,1499.0,Credit Card,sneha.patel0@example.com
+ORD1305,Sara Khan,Female,18.0,2023-12-10,,Sports,2.0,499.0,998.0,cash,
+ORD1000,Vikram Nair,,45.0,10-14-2023,Bangalore,,1.0,299.0,299.0,UPI,vikram.nair0@example.com
+ORD1011,Sara Khan,Female,25.0,12/01/2023,delhi,Clothing,2.0,,,Debit Card,sara.khan11@example.com
+ORD1271,Vikram Nair,,35.0,03/08/2023,Delhi,home & kitchen,3.0,999.0,2997.0,UPI,invalid_email
+ORD1022,Anita Rao,Male,50.0,11/12/2023,Delhi,books,-2.0,499.0,-998.0,credit card,anita.rao22@example.com
+ORD1365,John Doe,Male,45.0,07-Sep-2023,chennai,home & kitchen,2.0,199.0,398.0,,john.doe15@example.com
+ORD1182,Vikram Nair,F,30.0,11-01-2023,PUNE,Sports,5.0,199.0,9950.0,,vikram.nair32@example.com
+ORD1089,John Doe,Male,-1.0,19-Nov-2023,Bengaluru,home & kitchen,1.0,299.0,299.0,Credit Card,john.doe39@example.com
+ORD1117,Riya Gupta,Male,35.0,not_a_date,Delhi,electronics,1.0,1999.0,1999.0,cash,riya.gupta17@example.com
+ORD1131,John Doe,Male,22.0,17-Oct-2023,,ELECTRONICS,4.0,499.0,1996.0,credit card,john.doe31@example.com
+ORD1140,John Doe,Female,40.0,,Mumbai,,-2.0,4999.0,-9998.0,Debit Card,john.doe40@example.com
+ORD1101,Vikram Nair,M,-1.0,2023-05-21,MUMBAI,Home & Kitchen,2.0,-50.0,-1000.0,cash,vikram.nair1@example.com
+ORD1149,Riya Gupta,male,28.0,28/02/2024,mumbai,home & kitchen,1.0,499.0,499.0,credit card,invalid_email
+ORD1467,Vikram Nair,female,30.0,09/01/2024,Mumbai,Home & Kitchen,1.0,299.0,299.0,UPI,vikram.nair17@example.com
+ORD1018,John Doe,Male,45.0,2023-12-24,Mumbai,Electronics,1.0,,,Debit Card,john.doe18@example.com
+ORD1208,Amit Sharma,Female,22.0,,Bangalore,home & kitchen,10.0,299.0,2990.0,Credit Card,amit.sharma8@example.com
+ORD1153,Vikram Nair,Female,22.0,27/04/2024,Bengaluru,ELECTRONICS,4.0,,,credit card,vikram.nair3@example.com
+ORD1015,Sara Khan,female,35.0,31-May-2023,,,1.0,,,Debit Card,sara.khan15@example.com
+ORD1357,priya singh,F,45.0,06-14-2023,Chennai,electronics,2.0,4999.0,9998.0,,priya.singh7@example.com
+ORD1039,priya singh,Female,50.0,27-Oct-2023,chennai,Home & Kitchen,2.0,999.0,19980.0,Credit Card,priya.singh39@example.com
+ORD1054,Priya Singh,Female,25.0,2023-04-28,PUNE,Home & Kitchen,4.0,199.0,796.0,credit card,priya.singh4@example.com
+ORD1155,Sneha Patel,male,50.0,01/02/2024,Pune,clothing,1.0,499.0,499.0,Debit Card,sneha.patel5@example.com
+ORD1046,Vikram Nair,Female,55.0,27-Aug-2023,delhi,Clothing,4.0,999.0,3996.0,Cash,vikram.nair46@example.com
+ORD1093,Riya Gupta,,22.0,03-04-2024,,Clothing,3.0,499.0,1497.0,Credit Card,
+ORD1335,Rahul Verma,F,50.0,04-20-2024,Mumbai,home & kitchen,1.0,9999.0,9999.0,Debit Card,rahul.verma35@example.com
+ORD1412,priya singh,F,28.0,not_a_date,Mumbai,home & kitchen,5.0,199.0,9950.0,Debit Card,priya.singh12@example.com
+ORD1471,John Doe,FEMALE,50.0,18-Dec-2023,PUNE,electronics,2.0,299.0,598.0,Credit Card,invalid_email
+ORD1237,Sneha Patel,Female,35.0,12/04/2024,MUMBAI,Sports,3.0,999.0,2997.0,Debit Card,sneha.patel37@example.com
+ORD1323,Anita Rao,Male,22.0,02-23-2024,Bangalore,clothing,3.0,499.0,1497.0,Cash,anita.rao23@example.com
+ORD1470,Riya Gupta,Male,25.0,04-Sep-2023,chennai,,,999.0,,Debit Card,riya.gupta20@example.com
+ORD1511,Riya Gupta,F,40.0,01/08/2023,Delhi,ELECTRONICS,1.0,1999.0,-1999.0,upi,invalid_email
+ORD1361,Amit Sharma,Male,45.0,01-30-2024,delhi,home & kitchen,5.0,9999.0,49995.0,UPI,amit.sharma11@example.com
+ORD1364,priya singh,FEMALE,55.0,24-Aug-2023,Chennai,electronics,1.0,499.0,499.0,,priya.singh14@example.com
+ORD1275,Amit  Sharma,F,45.0,06-Mar-2024,Pune,Electronics,3.0,999.0,2997.0,Credit Card,amit..sharma25@example.com
+ORD1299,Rahul Verma,female,25.0,18-Oct-2023,PUNE,Books,1.0,299.0,299.0,Credit Card,rahul.verma49@example.com
+ORD1371,Sara Khan,Male,22.0,2024-01-04,Mumbai,Electronics,-2.0,499.0,-998.0,Debit Card,sara.khan21@example.com
+ORD1373,John Doe,,30.0,,Pune,clothing,1.0,299.0,299.0,cash,john.doe23@example.com
+ORD1165,Anita Rao,Male,55.0,24-May-2023,Delhi,books,3.0,199.0,597.0,Credit Card,anita.rao15@example.com
+ORD1084,Sara Khan,MALE,50.0,25/03/2023,PUNE,Home & Kitchen,1.0,499.0,499.0,Debit Card,sara.khan34@example.com
+ORD1173,priya singh,MALE,45.0,11-Mar-2023,Bengaluru,clothing,1.0,1499.0,1499.0,upi,priya.singh23@example.com
+ORD1393,Priya Singh,Female,,2023-11-17,chennai,Home & Kitchen,1.0,199.0,199.0,credit card,priya.singh43@example.com
+ORD1069,Priya Singh,Male,50.0,05-Feb-2023,Chennai,Sports,2.0,999.0,1998.0,Cash,priya.singh19@example.com
+ORD1331,Sneha Patel,,30.0,09/11/2023,MUMBAI,Electronics,1.0,1499.0,1499.0,Credit Card,sneha.patel31@example.com
+ORD1333,Sara Khan,F,50.0,2023-07-15,mumbai,Sports,3.0,1999.0,5997.0,Cash,sara.khan33@example.com
+ORD1132,Rahul Verma,male,-1.0,2023-03-20,chennai,Electronics,5.0,9999.0,49995.0,UPI,rahul.verma32@example.com
+ORD1172,priya singh,Female,40.0,12-Jan-2024,mumbai,home & kitchen,10.0,499.0,4990.0,Cash,priya.singh22@example.com
+ORD1124,Sara Khan,Male,22.0,09/10/2023,Pune,,5.0,999.0,49950.0,credit card,sara.khan24@example.com
+ORD1388,Sara Khan,Female,25.0,10/01/2024,Bangalore,ELECTRONICS,1.0,199.0,199.0,Debit Card,sara.khan38@example.com
+ORD1093,Riya Gupta,,22.0,03-04-2024,,Clothing,3.0,499.0,1497.0,Credit Card,
+ORD1503,Riya Gupta,FEMALE,22.0,2023-12-23,MUMBAI,books,2.0,199.0,398.0,Debit Card,riya.gupta3@example.com
+ORD1167,Priya Singh,FEMALE,30.0,28/12/2023,MUMBAI,ELECTRONICS,2.0,4999.0,-9998.0,upi,priya.singh17@example.com
+ORD1368,priya singh,Female,35.0,04-06-2024,delhi,,1.0,999.0,999.0,Cash,priya.singh18@example.com
+ORD1301,Rahul Verma,Female,28.0,not_a_date,mumbai,Books,10.0,499.0,4990.0,UPI,rahul.verma1@example.com
+ORD1228,Amit Sharma,,-1.0,2024-02-15,PUNE,Books,2.0,499.0,998.0,credit card,amit.sharma28@example.com
+ORD1382,Priya Singh,male,18.0,2023-05-07,Bangalore,books,3.0,4999.0,14997.0,Net Banking,priya.singh32@example.com
+ORD1235,Anita Rao,Female,35.0,26-Mar-2023,PUNE,Clothing,4.0,-50.0,-200.0,cash,invalid_email
+ORD1302,Sneha Patel,F,35.0,03-31-2023,Pune,,3.0,1499.0,-44970.0,cash,sneha.patel2@example.com
+ORD1460,Riya Gupta,male,25.0,08-10-2023,MUMBAI,clothing,5.0,1499.0,7495.0,Net Banking,riya.gupta10@example.com
+ORD1439,Anita Rao,male,40.0,09/11/2023,MUMBAI,Electronics,1.0,499.0,499.0,UPI,anita.rao39@example.com
+ORD1019,Priya Singh,male,50.0,07-12-2023,MUMBAI,books,,1499.0,,Credit Card,priya.singh19@example.com
+ORD1376,Amit Sharma,FEMALE,50.0,08-Apr-2024,Mumbai,books,1.0,999.0,-999.0,upi,amit.sharma26@example.com
+ORD1056,Michael Lee,Male,35.0,05/05/2023,chennai,Books,3.0,499.0,1497.0,credit card,michael.lee6@example.com
+ORD1229,Amit Sharma,FEMALE,50.0,not_a_date,delhi,Sports,1.0,1999.0,1999.0,,amit.sharma29@example.com
+ORD1277,Michael Lee,F,55.0,2023-11-16,Mumbai,ELECTRONICS,1.0,500000.0,500000.0,,michael.lee27@example.com
+ORD1375,priya singh,Male,18.0,23/02/2023,Mumbai,ELECTRONICS,2.0,1499.0,2998.0,Cash,priya.singh25@example.com
+ORD1265,Sneha Patel,Male,55.0,21-Dec-2023,mumbai,Electronics,1.0,499.0,499.0,UPI,sneha.patel15@example.com
+ORD1280,Vikram Nair,Male,25.0,21/09/2023,PUNE,electronics,1.0,299.0,299.0,Net Banking,vikram.nair30@example.com
+ORD1480,Priya Singh,Female,35.0,2024-05-13,chennai,,5.0,999.0,4995.0,Net Banking,priya.singh30@example.com
+ORD1220,Amit  Sharma,Female,30.0,2023-12-07,Mumbai,home & kitchen,2.0,1999.0,39980.0,Credit Card,amit..sharma20@example.com
+ORD1025,John Doe,female,25.0,11/07/2023,MUMBAI,books,1.0,4999.0,4999.0,upi,john.doe25@example.com
+ORD1286,Michael Lee,M,25.0,2024-03-20,Bengaluru,electronics,1.0,499.0,499.0,cash,michael.lee36@example.com
+ORD1042,Michael Lee,Male,50.0,2023-10-30,Chennai,home & kitchen,5.0,1499.0,7495.0,cash,michael.lee42@example.com
+ORD1395,Riya Gupta,M,30.0,08-02-2023,chennai,home & kitchen,3.0,999.0,-2997.0,credit card,riya.gupta45@example.com
+ORD1425,Priya Singh,Female,50.0,06-May-2024,PUNE,Electronics,3.0,1499.0,44970.0,Debit Card,priya.singh25@example.com
+ORD1195,Michael Lee,Male,35.0,29/10/2023,Bengaluru,,3.0,1499.0,4497.0,Debit Card,invalid_email
+ORD1452,Anita Rao,FEMALE,30.0,2024-05-05,Bangalore,home & kitchen,3.0,1499.0,4497.0,UPI,invalid_email
+ORD1154,Amit Sharma,female,30.0,11-May-2024,Bengaluru,clothing,3.0,9999.0,29997.0,Cash,amit.sharma4@example.com
+ORD1126,Priya Singh,,50.0,2024-03-11,Mumbai,,10.0,299.0,2990.0,cash,priya.singh26@example.com
+ORD1363,priya singh,female,25.0,01-17-2023,Delhi,ELECTRONICS,3.0,299.0,897.0,UPI,priya.singh13@example.com
+ORD1370,John Doe,,25.0,25-Nov-2023,Pune,Books,10.0,1999.0,-19990.0,cash,john.doe20@example.com
+ORD1031,Michael Lee,F,50.0,2024-03-30,Mumbai,Clothing,10.0,199.0,1990.0,Net Banking,michael.lee31@example.com
+ORD1113,Rahul Verma,F,28.0,15-Jan-2024,Bangalore,Books,1.0,199.0,199.0,credit card,rahul.verma13@example.com
+ORD1222,Priya Singh,,25.0,05-05-2023,mumbai,,2.0,1499.0,29980.0,credit card,invalid_email
+ORD1462,Amit Sharma,Male,40.0,08-28-2023,Pune,Clothing,3.0,299.0,897.0,,amit.sharma12@example.com
+ORD1177,Amit  Sharma,Male,30.0,17-Sep-2023,Pune,clothing,1.0,,,Cash,invalid_email
+ORD1057,Riya Gupta,Male,45.0,06-03-2023,Delhi,,5.0,299.0,1495.0,cash,riya.gupta7@example.com
+ORD1244,Sara Khan,Female,18.0,21/01/2023,Pune,Books,1.0,,,credit card,sara.khan44@example.com
+ORD1024,priya singh,M,-1.0,27/12/2023,Mumbai,Books,1.0,1499.0,14990.0,Debit Card,priya.singh24@example.com
+ORD1017,Anita Rao,female,35.0,2023-12-07,Mumbai,electronics,5.0,499.0,2495.0,UPI,anita.rao17@example.com
+ORD1402,Amit  Sharma,M,-1.0,2023-03-16,Chennai,,2.0,199.0,398.0,Net Banking,amit..sharma2@example.com
+ORD1066,Rahul Verma,Male,40.0,,delhi,electronics,3.0,199.0,597.0,UPI,rahul.verma16@example.com
+ORD1238,Vikram Nair,Female,35.0,2024-01-22,Chennai,,2.0,1999.0,3998.0,UPI,vikram.nair38@example.com
+ORD1272,Priya Singh,Female,40.0,03-10-2024,PUNE,clothing,3.0,299.0,897.0,,priya.singh22@example.com
+ORD1261,Rahul Verma,Male,18.0,09-Dec-2023,MUMBAI,ELECTRONICS,4.0,499.0,1996.0,cash,rahul.verma11@example.com
+ORD1353,Amit Sharma,Female,45.0,2024-05-13,Delhi,Clothing,3.0,999.0,2997.0,credit card,amit.sharma3@example.com
+ORD1094,Michael Lee,,50.0,06/04/2024,delhi,Sports,5.0,999.0,4995.0,upi,michael.lee44@example.com
+ORD1180,priya singh,F,18.0,23-Jan-2024,Bengaluru,Home & Kitchen,2.0,1999.0,3998.0,credit card,invalid_email
+ORD1192,Anita Rao,Male,30.0,,Pune,electronics,2.0,499.0,998.0,Net Banking,anita.rao42@example.com
+ORD1250,Amit  Sharma,MALE,30.0,2024-03-03,delhi,home & kitchen,-2.0,999.0,-1998.0,,amit..sharma0@example.com
+ORD1023,Priya Singh,female,200.0,14-Oct-2023,mumbai,Clothing,2.0,499.0,998.0,,priya.singh23@example.com
+ORD1502,priya singh,Female,30.0,2023-11-09,mumbai,Books,3.0,9999.0,29997.0,upi,priya.singh2@example.com
+ORD1456,Sara Khan,Male,45.0,2023-02-23,Bangalore,Clothing,10.0,499.0,4990.0,upi,sara.khan6@example.com
+ORD1518,Riya Gupta,M,30.0,29/03/2023,Bengaluru,Home & Kitchen,3.0,1999.0,5997.0,credit card,riya.gupta18@example.com
+ORD1005,Vikram Nair,,,2023-07-23,chennai,Home & Kitchen,2.0,199.0,398.0,UPI,vikram.nair5@example.com
+ORD1116,John Doe,Female,40.0,04-Jun-2023,Chennai,Home & Kitchen,4.0,999.0,3996.0,,invalid_email
+ORD1045,Rahul Verma,,28.0,2024-05-10,Mumbai,Sports,1.0,999.0,999.0,Cash,rahul.verma45@example.com
+ORD1311,Sara Khan,Female,50.0,not_a_date,,Sports,5.0,499.0,2495.0,cash,sara.khan11@example.com
+ORD1312,Sneha Patel,M,30.0,09/12/2023,PUNE,Home & Kitchen,1.0,999.0,999.0,Debit Card,sneha.patel12@example.com
+ORD1016,Rahul Verma,MALE,55.0,09/03/2024,Bangalore,,2.0,4999.0,9998.0,Debit Card,rahul.verma16@example.com
+ORD1048,Michael Lee,female,,12/05/2023,Bengaluru,clothing,2.0,1999.0,3998.0,upi,michael.lee48@example.com
+ORD1204,Sara Khan,Male,60.0,02-Dec-2023,,Sports,3.0,999.0,2997.0,Net Banking,sara.khan4@example.com
+ORD1414,Vikram Nair,Male,-1.0,12-30-2023,Pune,Clothing,5.0,199.0,995.0,Credit Card,vikram.nair14@example.com
+ORD1003,Sara Khan,F,35.0,2024-04-04,mumbai,ELECTRONICS,3.0,299.0,897.0,credit card,sara.khan3@example.com
+ORD1268,Michael Lee,,55.0,2023-04-10,mumbai,Books,3.0,1999.0,5997.0,,michael.lee18@example.com
+ORD1340,Rahul Verma,,-1.0,03-18-2024,Mumbai,books,,299.0,,UPI,rahul.verma40@example.com
+ORD1060,Sneha Patel,M,25.0,2023-08-30,Bangalore,,2.0,1499.0,2998.0,upi,sneha.patel10@example.com
+ORD1196,John Doe,male,45.0,25-Feb-2024,MUMBAI,clothing,1.0,1499.0,1499.0,,john.doe46@example.com
+ORD1090,Priya Singh,Female,25.0,04-10-2024,Mumbai,home & kitchen,10.0,1999.0,19990.0,Cash,priya.singh40@example.com
+ORD1110,Amit Sharma,FEMALE,25.0,2023-05-29,Bengaluru,Books,1.0,499.0,499.0,UPI,amit.sharma10@example.com
+ORD1362,Amit Sharma,Female,45.0,2023-01-20,Pune,books,3.0,299.0,897.0,Cash,amit.sharma12@example.com
+ORD1297,Michael Lee,Female,45.0,05-16-2023,mumbai,Books,3.0,499.0,1497.0,UPI,invalid_email
+ORD1029,Anita Rao,male,40.0,26/04/2024,Chennai,home & kitchen,2.0,4999.0,9998.0,upi,anita.rao29@example.com
+ORD1234,Riya Gupta,Male,35.0,12-Feb-2024,chennai,electronics,10.0,,,cash,riya.gupta34@example.com
+ORD1211,priya singh,MALE,28.0,19/01/2024,Delhi,Books,4.0,499.0,1996.0,Credit Card,priya.singh11@example.com
+ORD1026,Amit Sharma,Female,30.0,30-Mar-2023,PUNE,Sports,1.0,499.0,499.0,upi,amit.sharma26@example.com
+ORD1007,Rahul Verma,,55.0,not_a_date,Bengaluru,,2.0,,,Cash,rahul.verma7@example.com
+ORD1181,Michael Lee,Female,25.0,03-23-2023,chennai,Electronics,2.0,299.0,598.0,,michael.lee31@example.com
+ORD1050,Priya Singh,male,22.0,03-12-2023,MUMBAI,Home & Kitchen,2.0,299.0,598.0,upi,priya.singh0@example.com
+ORD1108,Amit  Sharma,Female,50.0,01-17-2024,Mumbai,Home & Kitchen,1.0,299.0,299.0,Debit Card,amit..sharma8@example.com
+ORD1037,priya singh,Female,40.0,not_a_date,MUMBAI,home & kitchen,2.0,,,,priya.singh37@example.com
+ORD1157,John Doe,Male,22.0,22-Jul-2023,Bangalore,ELECTRONICS,-2.0,999.0,-1998.0,cash,
+ORD1519,Riya Gupta,Male,25.0,14/01/2024,Delhi,ELECTRONICS,3.0,299.0,897.0,Net Banking,riya.gupta19@example.com
+ORD1118,Vikram Nair,Female,30.0,not_a_date,Chennai,electronics,10.0,-50.0,-5000.0,upi,vikram.nair18@example.com
+ORD1407,Riya Gupta,Female,22.0,03-06-2023,,books,3.0,299.0,897.0,upi,riya.gupta7@example.com
+ORD1114,Amit Sharma,male,28.0,02-26-2024,MUMBAI,home & kitchen,4.0,299.0,1196.0,upi,amit.sharma14@example.com
+ORD1515,Sneha Patel,Female,18.0,20-Nov-2023,Mumbai,home & kitchen,3.0,499.0,1497.0,Debit Card,sneha.patel15@example.com
+ORD1203,Anita Rao,,28.0,06-12-2023,chennai,Home & Kitchen,1.0,199.0,199.0,Debit Card,anita.rao3@example.com
+ORD1175,priya singh,Male,30.0,15/08/2023,Bengaluru,clothing,3.0,999.0,2997.0,upi,priya.singh25@example.com
+ORD1380,Amit Sharma,MALE,25.0,2023-01-25,MUMBAI,home & kitchen,2.0,4999.0,9998.0,cash,amit.sharma30@example.com
+ORD1231,Priya Singh,Male,40.0,05-14-2024,,clothing,10.0,999.0,9990.0,Credit Card,priya.singh31@example.com
+ORD1144,Riya Gupta,female,18.0,2023-03-19,MUMBAI,Home & Kitchen,3.0,499.0,1497.0,,riya.gupta44@example.com
+ORD1194,Amit  Sharma,F,28.0,12-31-2023,PUNE,home & kitchen,10.0,999.0,9990.0,credit card,amit..sharma44@example.com
+ORD1420,priya singh,Female,28.0,2023-07-29,Delhi,Electronics,5.0,4999.0,24995.0,,priya.singh20@example.com
+ORD1433,Riya Gupta,Female,40.0,16/08/2023,Chennai,Books,2.0,299.0,598.0,,riya.gupta33@example.com
+ORD1248,Anita Rao,female,30.0,05-13-2023,Bangalore,Clothing,1.0,999.0,999.0,Cash,anita.rao48@example.com
+ORD1289,Amit Sharma,F,30.0,02-16-2023,Bangalore,Sports,2.0,1499.0,2998.0,UPI,amit.sharma39@example.com
+ORD1415,Michael Lee,Male,22.0,2023-04-04,MUMBAI,Sports,5.0,1999.0,9995.0,Credit Card,michael.lee15@example.com
+ORD1505,John Doe,Female,22.0,28/06/2023,Chennai,ELECTRONICS,2.0,999.0,1998.0,Cash,john.doe5@example.com
+ORD1141,Rahul Verma,Male,40.0,24-Apr-2024,,clothing,2.0,499.0,998.0,UPI,rahul.verma41@example.com
+ORD1416,Sneha Patel,F,35.0,2023-05-20,Pune,electronics,1.0,299.0,299.0,,sneha.patel16@example.com
+ORD1067,Amit Sharma,female,50.0,07-Oct-2023,Chennai,electronics,3.0,499.0,1497.0,,amit.sharma17@example.com
+ORD1281,Riya Gupta,F,28.0,29-Feb-2024,Chennai,home & kitchen,2.0,499.0,998.0,UPI,riya.gupta31@example.com
+ORD1227,John Doe,Female,18.0,08-01-2023,Delhi,ELECTRONICS,2.0,4999.0,9998.0,Net Banking,john.doe27@example.com
+ORD1168,Riya Gupta,Female,30.0,19/01/2024,Delhi,home & kitchen,1.0,4999.0,4999.0,credit card,riya.gupta18@example.com
+ORD1188,Sneha Patel,male,18.0,2023-10-28,Mumbai,electronics,1.0,499.0,499.0,Cash,sneha.patel38@example.com
+ORD1329,Amit Sharma,,40.0,03-26-2024,Mumbai,home & kitchen,1.0,499.0,-499.0,credit card,amit.sharma29@example.com
+ORD1428,Rahul Verma,FEMALE,-1.0,2023-05-18,Bengaluru,Books,4.0,499.0,1996.0,Debit Card,
+ORD1496,Michael Lee,,45.0,20/11/2023,chennai,Home & Kitchen,2.0,9999.0,19998.0,cash,michael.lee46@example.com
+ORD1193,Sara Khan,,22.0,11/09/2023,delhi,Books,2.0,4999.0,9998.0,UPI,sara.khan43@example.com
+ORD1081,Priya Singh,F,40.0,03-Jan-2023,Mumbai,,1.0,999.0,999.0,Cash,priya.singh31@example.com
+ORD1109,Rahul Verma,F,-1.0,2024-04-07,Delhi,books,3.0,1499.0,4497.0,UPI,rahul.verma9@example.com
+ORD1287,Sneha Patel,Female,55.0,04-Aug-2023,PUNE,Home & Kitchen,3.0,199.0,597.0,,sneha.patel37@example.com
+ORD1145,Vikram Nair,Female,35.0,07-09-2023,Pune,Books,2.0,1499.0,2998.0,credit card,vikram.nair45@example.com
+ORD1092,Sara Khan,Female,45.0,01-12-2023,chennai,Books,4.0,,,Credit Card,sara.khan42@example.com
+ORD1152,Rahul Verma,male,25.0,10-15-2023,Pune,ELECTRONICS,1.0,9999.0,9999.0,,rahul.verma2@example.com
+ORD1464,Rahul Verma,M,35.0,21-Dec-2023,Bangalore,books,1.0,1499.0,1499.0,,rahul.verma14@example.com
+ORD1447,priya singh,Male,25.0,12/04/2024,Bengaluru,electronics,2.0,1999.0,3998.0,Cash,priya.singh47@example.com
+ORD1257,Sneha Patel,,28.0,19/05/2023,mumbai,home & kitchen,1.0,499.0,499.0,UPI,sneha.patel7@example.com
+ORD1278,Michael Lee,Male,25.0,2023-07-22,Bangalore,,2.0,199.0,398.0,credit card,michael.lee28@example.com
+ORD1405,Riya Gupta,Male,45.0,not_a_date,delhi,clothing,2.0,199.0,398.0,credit card,invalid_email
+ORD1275,Amit  Sharma,F,45.0,06-Mar-2024,Pune,Electronics,3.0,999.0,2997.0,Credit Card,amit..sharma25@example.com
+ORD1103,Sara Khan,male,30.0,12-Jan-2023,delhi,clothing,1.0,4999.0,4999.0,upi,
+ORD1322,Priya Singh,,30.0,not_a_date,Bengaluru,,1.0,199.0,199.0,Debit Card,priya.singh22@example.com
+ORD1074,Anita Rao,,45.0,2023-10-27,MUMBAI,books,1.0,9999.0,9999.0,Debit Card,anita.rao24@example.com
+ORD1349,Amit  Sharma,,25.0,2023-06-11,MUMBAI,home & kitchen,2.0,999.0,1998.0,cash,amit..sharma49@example.com
+ORD1006,Riya Gupta,,50.0,08-Nov-2023,chennai,Books,10.0,-50.0,-500.0,upi,invalid_email
+ORD1119,Riya Gupta,Female,22.0,05-18-2023,mumbai,Books,5.0,4999.0,24995.0,Debit Card,
+ORD1318,Rahul Verma,,-1.0,,PUNE,home & kitchen,1.0,1999.0,1999.0,Debit Card,invalid_email
+ORD1338,priya singh,MALE,25.0,23/07/2023,delhi,Books,3.0,1999.0,5997.0,Net Banking,priya.singh38@example.com
+ORD1403,Anita Rao,F,55.0,2024-04-23,delhi,Electronics,3.0,9999.0,29997.0,credit card,invalid_email
+ORD1488,Anita Rao,FEMALE,40.0,20-Dec-2023,,Electronics,2.0,1999.0,3998.0,credit card,anita.rao38@example.com
+ORD1290,Priya Singh,Male,55.0,03/04/2023,Mumbai,Clothing,2.0,199.0,398.0,credit card,priya.singh40@example.com
+ORD1478,Riya Gupta,Female,45.0,26-Mar-2024,Bengaluru,,2.0,999.0,1998.0,cash,
+ORD1334,Vikram Nair,MALE,30.0,not_a_date,chennai,books,1.0,4999.0,4999.0,UPI,
+ORD1436,Sneha Patel,M,-1.0,30/06/2023,Mumbai,,10.0,1499.0,14990.0,Credit Card,sneha.patel36@example.com
+ORD1310,Amit Sharma,male,30.0,2023-08-28,mumbai,clothing,2.0,4999.0,9998.0,Cash,amit.sharma10@example.com
+ORD1036,priya singh,,60.0,2023-01-03,PUNE,,3.0,199.0,597.0,Debit Card,priya.singh36@example.com
+ORD1139,Rahul Verma,Male,55.0,05/05/2024,PUNE,Home & Kitchen,3.0,4999.0,14997.0,UPI,rahul.verma39@example.com
+ORD1253,priya singh,Male,18.0,04-Oct-2023,Mumbai,,2.0,1999.0,3998.0,,priya.singh3@example.com
+ORD1321,Priya Singh,Male,40.0,2023-01-02,Delhi,home & kitchen,5.0,1499.0,7495.0,cash,priya.singh21@example.com
+ORD1059,Priya Singh,,30.0,05-26-2023,,Books,1.0,199.0,199.0,Cash,priya.singh9@example.com
+ORD1111,Sara Khan,MALE,40.0,20-Sep-2023,Bangalore,,,1499.0,,credit card,sara.khan11@example.com
+ORD1298,Michael Lee,M,28.0,2023-04-03,Chennai,Books,1.0,999.0,999.0,,michael.lee48@example.com
+ORD1291,Amit Sharma,Female,18.0,2023-10-03,,clothing,3.0,199.0,597.0,Net Banking,amit.sharma41@example.com
+ORD1262,Riya Gupta,Female,35.0,02-13-2024,Pune,Clothing,-2.0,299.0,-598.0,Debit Card,riya.gupta12@example.com
+ORD1410,Michael Lee,,30.0,04-04-2024,Bengaluru,Sports,2.0,199.0,398.0,UPI,michael.lee10@example.com
+ORD1150,Riya Gupta,Female,22.0,11/11/2023,,,3.0,1499.0,4497.0,Cash,invalid_email
+ORD1266,Vikram Nair,M,,13/08/2023,Bangalore,home & kitchen,4.0,999.0,3996.0,credit card,vikram.nair16@example.com
+ORD1434,Anita Rao,MALE,28.0,12-06-2023,PUNE,,1.0,4999.0,4999.0,Credit Card,anita.rao34@example.com
+ORD1038,Rahul Verma,Female,28.0,2023-01-12,Bengaluru,books,1.0,9999.0,9999.0,UPI,rahul.verma38@example.com
+ORD1356,John Doe,Male,200.0,14/04/2023,PUNE,clothing,2.0,1499.0,2998.0,,john.doe6@example.com
+ORD1198,Rahul Verma,Female,30.0,08-19-2023,PUNE,home & kitchen,1.0,,,UPI,rahul.verma48@example.com
+ORD1411,Sara Khan,F,25.0,2023-08-06,Mumbai,Clothing,3.0,299.0,897.0,credit card,sara.khan11@example.com
+ORD1146,Vikram Nair,male,,05-20-2023,mumbai,electronics,10.0,199.0,1990.0,cash,vikram.nair46@example.com
+ORD1446,priya singh,Female,18.0,2023-04-14,MUMBAI,home & kitchen,3.0,999.0,2997.0,Net Banking,priya.singh46@example.com
+ORD1147,Amit  Sharma,male,35.0,30-Jun-2023,chennai,Electronics,5.0,299.0,1495.0,,amit..sharma47@example.com
+ORD1355,Amit Sharma,Female,50.0,2024-03-10,,,2.0,,,cash,
+ORD1323,Anita Rao,Male,22.0,02-23-2024,Bangalore,clothing,3.0,499.0,1497.0,Cash,anita.rao23@example.com
+ORD1123,Michael Lee,M,18.0,2023-07-10,Chennai,Home & Kitchen,1.0,499.0,499.0,Net Banking,michael.lee23@example.com
+ORD1481,Anita Rao,Male,35.0,08-29-2023,Chennai,Books,3.0,9999.0,29997.0,Credit Card,
+ORD1096,priya singh,,60.0,13/12/2023,Chennai,Clothing,5.0,4999.0,24995.0,credit card,priya.singh46@example.com
+ORD1143,John Doe,Male,40.0,03-09-2024,PUNE,Home & Kitchen,3.0,1499.0,4497.0,Debit Card,john.doe43@example.com
+ORD1239,Amit  Sharma,Female,,09/02/2023,,Books,5.0,1499.0,7495.0,cash,amit..sharma39@example.com
+ORD1472,Vikram Nair,female,25.0,2023-02-08,MUMBAI,books,1.0,299.0,299.0,Debit Card,vikram.nair22@example.com
+ORD1097,priya singh,Female,45.0,10-Apr-2024,PUNE,Electronics,5.0,999.0,4995.0,,priya.singh47@example.com
+ORD1449,John Doe,FEMALE,45.0,18/07/2023,mumbai,,10.0,299.0,2990.0,Debit Card,john.doe49@example.com
+ORD1293,John Doe,Male,25.0,03-04-2024,Mumbai,ELECTRONICS,4.0,499.0,19960.0,credit card,john.doe43@example.com
+ORD1399,Sara Khan,male,45.0,22/01/2023,Bangalore,ELECTRONICS,4.0,4999.0,19996.0,Cash,sara.khan49@example.com
+ORD1122,Vikram Nair,Female,200.0,2023-06-13,chennai,Home & Kitchen,3.0,299.0,897.0,Cash,vikram.nair22@example.com
+ORD1183,Amit Sharma,,60.0,19-Apr-2023,Delhi,Clothing,1.0,1999.0,1999.0,UPI,amit.sharma33@example.com
+ORD1202,Amit  Sharma,MALE,35.0,30/12/2023,mumbai,books,2.0,,,Debit Card,amit..sharma2@example.com
+ORD1246,Sneha Patel,Female,55.0,2023-10-10,Delhi,Sports,2.0,1999.0,3998.0,Cash,sneha.patel46@example.com
+ORD1346,Rahul Verma,FEMALE,50.0,2024-01-04,MUMBAI,Electronics,3.0,-50.0,-150.0,upi,rahul.verma46@example.com
+ORD1336,Amit Sharma,Female,28.0,05-06-2023,Bengaluru,Sports,2.0,4999.0,9998.0,,amit.sharma36@example.com
+ORD1400,Amit Sharma,Female,40.0,15-Apr-2024,Mumbai,Sports,3.0,499.0,1497.0,cash,invalid_email
+ORD1408,Rahul Verma,F,35.0,03-Mar-2024,mumbai,books,1.0,499.0,4990.0,Cash,rahul.verma8@example.com
+ORD1450,Vikram Nair,Male,35.0,10-28-2023,Mumbai,clothing,1.0,499.0,499.0,UPI,vikram.nair0@example.com
+ORD1320,Priya Singh,MALE,45.0,01-28-2023,chennai,electronics,5.0,1999.0,9995.0,Net Banking,priya.singh20@example.com
+ORD1125,priya singh,,28.0,09/09/2023,Pune,Clothing,2.0,199.0,398.0,Cash,priya.singh25@example.com
+ORD1342,Vikram Nair,Male,50.0,not_a_date,,books,2.0,499.0,998.0,Debit Card,vikram.nair42@example.com
+ORD1223,Priya Singh,male,50.0,28/02/2024,PUNE,Books,5.0,1999.0,9995.0,Credit Card,priya.singh23@example.com
+ORD1514,John Doe,Female,50.0,19-May-2023,chennai,ELECTRONICS,-2.0,499.0,-998.0,cash,john.doe14@example.com
+ORD1219,Amit Sharma,F,22.0,29/03/2024,Bengaluru,Electronics,1.0,,,Credit Card,amit.sharma19@example.com
+ORD1129,Vikram Nair,Male,40.0,2023-01-29,Pune,ELECTRONICS,1.0,999.0,999.0,Credit Card,vikram.nair29@example.com
+ORD1477,Riya Gupta,Female,45.0,,chennai,Books,2.0,199.0,398.0,,invalid_email
+ORD1325,Michael Lee,F,50.0,2023-08-11,Bengaluru,Sports,1.0,499.0,499.0,Cash,michael.lee25@example.com
+ORD1307,Sara Khan,M,22.0,05-27-2023,Pune,Electronics,1.0,499.0,499.0,Cash,sara.khan7@example.com
+ORD1485,Amit Sharma,Male,35.0,2023-04-24,Bengaluru,home & kitchen,3.0,4999.0,14997.0,cash,amit.sharma35@example.com
+ORD1487,John Doe,M,50.0,not_a_date,MUMBAI,Electronics,3.0,9999.0,29997.0,upi,john.doe37@example.com
+ORD1404,Vikram Nair,F,45.0,06/04/2023,mumbai,,5.0,499.0,2495.0,Credit Card,vikram.nair4@example.com
+ORD1332,Sara Khan,Female,22.0,16/06/2023,Bengaluru,home & kitchen,2.0,1999.0,3998.0,Debit Card,sara.khan32@example.com
+ORD1294,John Doe,Female,55.0,06-11-2023,Bengaluru,clothing,4.0,299.0,1196.0,cash,john.doe44@example.com
+ORD1417,Sneha Patel,Female,55.0,10-31-2023,Pune,Electronics,5.0,,,Cash,sneha.patel17@example.com
+ORD1384,Riya Gupta,,35.0,19-Jan-2024,chennai,Home & Kitchen,3.0,4999.0,14997.0,credit card,riya.gupta34@example.com
+ORD1438,Anita Rao,Female,45.0,2023-06-02,MUMBAI,clothing,1.0,1499.0,1499.0,cash,anita.rao38@example.com
+ORD1112,Rahul Verma,F,30.0,09-17-2023,Bangalore,Books,3.0,199.0,597.0,cash,rahul.verma12@example.com
+ORD1179,Vikram Nair,Male,,2023-08-04,Mumbai,Clothing,100.0,1999.0,199900.0,Net Banking,vikram.nair29@example.com
+ORD1348,Sara Khan,Female,25.0,2023-03-09,MUMBAI,home & kitchen,1.0,299.0,299.0,upi,sara.khan48@example.com
+ORD1383,Michael Lee,female,35.0,04-14-2023,Bengaluru,,2.0,499.0,998.0,Net Banking,michael.lee33@example.com
+ORD1374,Rahul Verma,F,35.0,24/04/2024,Bangalore,Home & Kitchen,1.0,499.0,-499.0,UPI,rahul.verma24@example.com
+ORD1314,Sara Khan,Male,45.0,2024-04-22,,electronics,2.0,1499.0,2998.0,Credit Card,sara.khan14@example.com
+ORD1151,priya singh,Male,45.0,05-Oct-2023,Chennai,Sports,4.0,499.0,1996.0,Net Banking,priya.singh1@example.com
+ORD1448,priya singh,,30.0,2023-10-05,Mumbai,electronics,2.0,500000.0,1000000.0,Credit Card,priya.singh48@example.com
+ORD1233,priya singh,M,35.0,11-03-2023,PUNE,Home & Kitchen,2.0,299.0,598.0,cash,priya.singh33@example.com
+ORD1507,Sneha Patel,M,35.0,2024-03-28,Bengaluru,,3.0,4999.0,14997.0,credit card,sneha.patel7@example.com
+ORD1352,John Doe,M,18.0,2024-05-06,Mumbai,Books,1.0,199.0,199.0,,john.doe2@example.com
+ORD1164,Rahul Verma,Female,30.0,2023-05-08,Bengaluru,,4.0,499.0,1996.0,cash,rahul.verma14@example.com
+ORD1317,Michael Lee,Female,45.0,27/02/2024,Bengaluru,Books,1.0,299.0,299.0,UPI,michael.lee17@example.com
+ORD1136,Amit  Sharma,F,45.0,2023-06-01,Delhi,,3.0,999.0,2997.0,UPI,amit..sharma36@example.com
+ORD1197,Amit Sharma,Male,18.0,18-Sep-2023,delhi,clothing,-2.0,199.0,-398.0,Credit Card,amit.sharma47@example.com
+ORD1258,priya singh,Male,28.0,2023-07-31,Chennai,Books,2.0,499.0,998.0,cash,priya.singh8@example.com
+ORD1232,John Doe,female,25.0,03-30-2023,Delhi,Electronics,2.0,199.0,398.0,Debit Card,john.doe32@example.com
+ORD1115,Amit  Sharma,Female,30.0,10/07/2023,Bengaluru,Books,10.0,299.0,2990.0,,amit..sharma15@example.com
+ORD1120,Michael Lee,MALE,22.0,not_a_date,Pune,,1.0,299.0,299.0,Credit Card,michael.lee20@example.com
+ORD1396,Priya Singh,Female,40.0,21/03/2024,delhi,Books,5.0,1499.0,7495.0,credit card,priya.singh46@example.com
+ORD1224,priya singh,Female,22.0,07-11-2023,Bengaluru,Home & Kitchen,,1499.0,,cash,priya.singh24@example.com
+ORD1457,Sneha Patel,,55.0,15-Jan-2023,delhi,books,5.0,9999.0,49995.0,Credit Card,sneha.patel7@example.com
+ORD1381,Rahul Verma,Male,30.0,20-Aug-2023,MUMBAI,Books,3.0,4999.0,14997.0,Credit Card,invalid_email
+ORD1347,Anita Rao,Male,45.0,2024-05-14,Delhi,Sports,3.0,199.0,597.0,Cash,anita.rao47@example.com
+ORD1127,Amit Sharma,male,200.0,2024-02-01,mumbai,,3.0,,,Cash,amit.sharma27@example.com
+ORD1381,Rahul Verma,Male,30.0,20-Aug-2023,MUMBAI,Books,3.0,4999.0,14997.0,Credit Card,invalid_email
+ORD1285,Riya Gupta,,40.0,26-Mar-2024,chennai,Clothing,1.0,199.0,199.0,UPI,riya.gupta35@example.com
+ORD1492,Riya Gupta,Female,30.0,2023-02-09,Bangalore,Books,1.0,,,UPI,riya.gupta42@example.com
+ORD1468,Riya Gupta,M,25.0,2024-01-06,Mumbai,Electronics,1.0,199.0,199.0,upi,riya.gupta18@example.com
+ORD1107,Sara Khan,Female,50.0,01-05-2023,Delhi,electronics,1.0,199.0,199.0,Credit Card,sara.khan7@example.com
+ORD1421,Rahul Verma,M,28.0,2023-01-16,mumbai,Home & Kitchen,,4999.0,,Credit Card,rahul.verma21@example.com
+ORD1369,Michael Lee,,25.0,27-Aug-2023,Delhi,books,1.0,1499.0,14990.0,credit card,michael.lee19@example.com
+ORD1133,priya singh,,45.0,2024-04-11,delhi,ELECTRONICS,2.0,299.0,5980.0,,
+ORD1362,Amit Sharma,Female,45.0,2023-01-20,Pune,books,3.0,299.0,897.0,Cash,amit.sharma12@example.com
+ORD1044,John Doe,Female,45.0,04-14-2024,delhi,clothing,5.0,999.0,4995.0,upi,john.doe44@example.com
+ORD1169,Michael Lee,,35.0,29-Feb-2024,MUMBAI,Books,2.0,-50.0,-100.0,Debit Card,michael.lee19@example.com
+ORD1065,Sara Khan,Male,40.0,2023-09-20,chennai,Sports,4.0,199.0,796.0,Credit Card,sara.khan15@example.com
+ORD1283,Vikram Nair,F,60.0,02-04-2023,Pune,electronics,1.0,-50.0,-50.0,upi,vikram.nair33@example.com
+ORD1085,Vikram Nair,Female,30.0,2023-10-15,delhi,Sports,1.0,4999.0,4999.0,Debit Card,vikram.nair35@example.com
+ORD1242,Amit Sharma,Male,40.0,02-Oct-2023,chennai,Home & Kitchen,2.0,1499.0,2998.0,Debit Card,amit.sharma42@example.com
+ORD1186,Amit  Sharma,F,22.0,05-26-2023,mumbai,,2.0,500000.0,1000000.0,,amit..sharma36@example.com
+ORD1437,Riya Gupta,male,40.0,,Mumbai,home & kitchen,5.0,999.0,4995.0,UPI,riya.gupta37@example.com
+ORD1159,Vikram Nair,Female,35.0,2023-01-29,PUNE,Clothing,2.0,199.0,398.0,UPI,vikram.nair9@example.com
+ORD1012,John Doe,Male,35.0,not_a_date,MUMBAI,,2.0,999.0,1998.0,,john.doe12@example.com
+ORD1035,Riya Gupta,Female,40.0,20/04/2023,Chennai,ELECTRONICS,10.0,199.0,1990.0,,riya.gupta35@example.com
+ORD1028,Riya Gupta,M,22.0,12/04/2023,MUMBAI,clothing,2.0,499.0,998.0,Cash,riya.gupta28@example.com
+ORD1170,John Doe,M,50.0,27/03/2023,mumbai,,3.0,999.0,2997.0,credit card,invalid_email
+ORD1142,Amit Sharma,M,22.0,13-Sep-2023,Bangalore,ELECTRONICS,1.0,4999.0,4999.0,Debit Card,amit.sharma42@example.com
+ORD1453,Sneha Patel,M,40.0,04/08/2023,Chennai,Electronics,1.0,499.0,499.0,Credit Card,sneha.patel3@example.com
+ORD1386,Riya Gupta,Female,35.0,22-Jun-2023,delhi,Books,1.0,1499.0,1499.0,credit card,riya.gupta36@example.com
+ORD1221,Amit Sharma,Female,50.0,07/03/2023,Pune,,3.0,999.0,2997.0,cash,amit.sharma21@example.com
+ORD1095,priya singh,male,30.0,,Bengaluru,clothing,1.0,1499.0,1499.0,upi,priya.singh45@example.com
+ORD1051,Sneha Patel,M,35.0,25-Oct-2023,MUMBAI,Sports,2.0,299.0,598.0,upi,sneha.patel1@example.com
+ORD1240,Sara Khan,Female,55.0,2023-01-08,Mumbai,Books,4.0,1499.0,59960.0,UPI,sara.khan40@example.com
+ORD1423,priya singh,female,25.0,2023-06-22,Pune,Electronics,2.0,1499.0,2998.0,UPI,invalid_email
+ORD1351,Priya Singh,Female,200.0,20/02/2023,delhi,books,1.0,500000.0,500000.0,credit card,priya.singh1@example.com
+ORD1432,Riya Gupta,F,40.0,not_a_date,Chennai,Books,1.0,199.0,199.0,credit card,invalid_email
+ORD1178,Riya Gupta,Male,30.0,04-29-2023,chennai,electronics,2.0,4999.0,9998.0,credit card,riya.gupta28@example.com
+ORD1444,Sara Khan,male,45.0,06/06/2023,mumbai,electronics,2.0,,,,sara.khan44@example.com
+ORD1041,Sneha Patel,F,18.0,,Mumbai,Electronics,-2.0,199.0,-3980.0,UPI,sneha.patel41@example.com
+ORD1495,Anita Rao,Female,25.0,13/04/2023,mumbai,Home & Kitchen,4.0,499.0,1996.0,cash,anita.rao45@example.com
+ORD1441,priya singh,,40.0,2023-11-03,Chennai,home & kitchen,10.0,4999.0,49990.0,Cash,
+ORD1206,Sneha Patel,Female,22.0,07-03-2023,Mumbai,ELECTRONICS,10.0,199.0,1990.0,Cash,sneha.patel6@example.com
+ORD1392,Vikram Nair,Female,30.0,27/01/2023,MUMBAI,Home & Kitchen,2.0,4999.0,9998.0,Net Banking,vikram.nair42@example.com
+ORD1282,Rahul Verma,,25.0,21/04/2024,MUMBAI,Sports,2.0,999.0,1998.0,cash,rahul.verma32@example.com
+ORD1358,Rahul Verma,Male,30.0,2023-05-25,Pune,books,1.0,199.0,199.0,UPI,rahul.verma8@example.com
+ORD1397,Riya Gupta,Female,30.0,21-Feb-2023,Bangalore,books,5.0,500000.0,2500000.0,upi,riya.gupta47@example.com
+ORD1254,Amit  Sharma,Female,28.0,04-13-2024,chennai,Books,2.0,1999.0,3998.0,credit card,amit..sharma4@example.com
+ORD1469,John Doe,F,30.0,04-17-2023,PUNE,ELECTRONICS,5.0,499.0,2495.0,cash,john.doe19@example.com
+ORD1004,John Doe,female,50.0,2023-10-11,PUNE,ELECTRONICS,3.0,-50.0,-150.0,Credit Card,john.doe4@example.com
+ORD1256,Rahul Verma,M,45.0,25-Jun-2023,PUNE,clothing,10.0,,,credit card,rahul.verma6@example.com
+ORD1509,John Doe,Female,40.0,2023-07-25,chennai,Electronics,,1999.0,,upi,john.doe9@example.com
+ORD1100,Michael Lee,Female,30.0,03-11-2024,chennai,clothing,1.0,199.0,199.0,,michael.lee0@example.com
+ORD1226,Vikram Nair,FEMALE,30.0,01-Jan-2024,MUMBAI,Home & Kitchen,2.0,299.0,598.0,cash,vikram.nair26@example.com
+ORD1508,Amit Sharma,MALE,35.0,2023-07-09,,Books,5.0,1999.0,9995.0,credit card,amit.sharma8@example.com
+ORD1213,Priya Singh,female,,2024-04-16,Mumbai,Home & Kitchen,2.0,999.0,1998.0,Credit Card,priya.singh13@example.com
+ORD1479,Amit Sharma,,35.0,22/09/2023,,Electronics,2.0,999.0,1998.0,Debit Card,amit.sharma29@example.com
+ORD1171,Anita Rao,F,35.0,28/07/2023,delhi,electronics,1.0,999.0,999.0,credit card,anita.rao21@example.com
+ORD1098,Michael Lee,M,40.0,10/09/2023,Mumbai,Books,4.0,999.0,3996.0,,michael.lee48@example.com
+ORD1292,priya singh,,50.0,30-Mar-2024,,Clothing,5.0,1999.0,9995.0,Debit Card,priya.singh42@example.com
+ORD1215,Amit Sharma,female,35.0,2023-06-27,Delhi,Electronics,1.0,1499.0,1499.0,credit card,amit.sharma15@example.com
+ORD1061,priya singh,,40.0,2023-08-14,mumbai,electronics,1.0,1999.0,1999.0,Debit Card,priya.singh11@example.com
+ORD1406,Vikram Nair,,25.0,12-Jan-2024,Bengaluru,Clothing,5.0,1999.0,9995.0,Debit Card,vikram.nair6@example.com
+ORD1047,John Doe,male,25.0,24/02/2024,PUNE,Sports,5.0,999.0,-4995.0,upi,john.doe47@example.com
+ORD1032,Amit Sharma,M,22.0,07-18-2023,mumbai,Electronics,1.0,299.0,299.0,UPI,amit.sharma32@example.com
+ORD1267,Sneha Patel,Male,22.0,01/04/2023,Pune,books,2.0,199.0,398.0,Debit Card,sneha.patel17@example.com
+ORD1327,Amit Sharma,,40.0,2023-04-09,Delhi,Books,3.0,499.0,1497.0,UPI,amit.sharma27@example.com
+ORD1200,priya singh,MALE,50.0,12-Nov-2023,Bengaluru,,4.0,,,UPI,priya.singh0@example.com
+ORD1506,Vikram Nair,female,30.0,02-07-2023,Bengaluru,ELECTRONICS,4.0,499.0,1996.0,Cash,vikram.nair6@example.com
+ORD1027,priya singh,F,28.0,2023-06-08,Delhi,Sports,4.0,1499.0,5996.0,credit card,priya.singh27@example.com
+ORD1489,Vikram Nair,male,,16-Jul-2023,MUMBAI,Sports,5.0,299.0,1495.0,credit card,vikram.nair39@example.com
+ORD1230,Rahul Verma,Male,50.0,09-11-2023,chennai,electronics,1.0,499.0,499.0,Net Banking,rahul.verma30@example.com
+ORD1260,Sneha Patel,M,40.0,20-Jul-2023,mumbai,ELECTRONICS,5.0,299.0,1495.0,Net Banking,sneha.patel10@example.com
+ORD1378,John Doe,F,60.0,19/01/2023,chennai,Home & Kitchen,2.0,999.0,1998.0,Net Banking,john.doe28@example.com
+ORD1288,priya singh,Male,200.0,06-Mar-2024,chennai,Books,2.0,299.0,598.0,Credit Card,priya.singh38@example.com
+ORD1418,Amit Sharma,F,22.0,30-Oct-2023,,Clothing,,9999.0,,Credit Card,invalid_email
+ORD1162,Vikram Nair,Male,28.0,07-03-2023,PUNE,electronics,100.0,,,Net Banking,vikram.nair12@example.com
+ORD1391,Anita Rao,female,35.0,01-27-2024,Bangalore,electronics,3.0,499.0,1497.0,,invalid_email
+ORD1482,Michael Lee,,35.0,06-12-2023,Chennai,Sports,4.0,999.0,3996.0,Net Banking,michael.lee32@example.com
+ORD1138,Amit Sharma,,,02-03-2024,Mumbai,ELECTRONICS,2.0,4999.0,9998.0,,amit.sharma38@example.com
+ORD1062,priya singh,female,30.0,2024-03-07,Chennai,Sports,4.0,299.0,1196.0,Debit Card,priya.singh12@example.com
+ORD1135,Anita Rao,Female,45.0,2023-02-12,Pune,,1.0,199.0,199.0,credit card,anita.rao35@example.com
+ORD1128,Vikram Nair,F,50.0,2024-01-28,Bengaluru,Sports,1.0,999.0,999.0,,vikram.nair28@example.com
+ORD1192,Anita Rao,Male,30.0,,Pune,electronics,2.0,499.0,998.0,Net Banking,anita.rao42@example.com
+ORD1008,Vikram Nair,female,30.0,04-01-2024,Bengaluru,home & kitchen,2.0,1999.0,3998.0,UPI,vikram.nair8@example.com
+ORD1326,Sneha Patel,,,2023-10-11,Chennai,Books,3.0,9999.0,29997.0,Cash,sneha.patel26@example.com
+ORD1344,Anita Rao,Female,50.0,2023-05-05,mumbai,ELECTRONICS,3.0,299.0,8970.0,Cash,anita.rao44@example.com
+ORD1064,priya singh,Female,55.0,16/03/2024,MUMBAI,Electronics,1.0,499.0,499.0,Cash,priya.singh14@example.com
+ORD1300,Rahul Verma,Female,22.0,,delhi,home & kitchen,2.0,1499.0,2998.0,Cash,rahul.verma0@example.com
+ORD1014,Sara Khan,MALE,28.0,02/03/2024,Mumbai,,2.0,500000.0,1000000.0,Debit Card,sara.khan14@example.com
+ORD1156,Sneha Patel,Male,45.0,26/12/2023,PUNE,Sports,4.0,299.0,1196.0,cash,sneha.patel6@example.com
+ORD1040,Vikram Nair,Female,28.0,22/11/2023,Mumbai,Sports,1.0,,,Cash,vikram.nair40@example.com
+ORD1379,Vikram Nair,FEMALE,200.0,not_a_date,Bengaluru,Clothing,-2.0,500000.0,-1000000.0,Net Banking,
+ORD1187,Michael Lee,M,22.0,09-08-2023,Delhi,,2.0,199.0,398.0,UPI,michael.lee37@example.com
+ORD1010,Amit  Sharma,female,28.0,2023-02-28,Delhi,,3.0,499.0,1497.0,credit card,amit..sharma10@example.com
+ORD1216,John Doe,female,55.0,23/11/2023,chennai,electronics,5.0,9999.0,49995.0,Cash,john.doe16@example.com
+ORD1409,Priya Singh,Female,18.0,05-21-2023,Bengaluru,clothing,1.0,499.0,499.0,Debit Card,priya.singh9@example.com
+ORD1279,Priya Singh,Male,25.0,2023-08-10,Chennai,electronics,1.0,1999.0,1999.0,Cash,priya.singh29@example.com
+ORD1494,John Doe,Female,50.0,09-Aug-2023,MUMBAI,Books,3.0,1999.0,5997.0,upi,john.doe44@example.com
+ORD1490,Rahul Verma,male,28.0,09-Apr-2023,Bengaluru,clothing,2.0,499.0,998.0,Cash,rahul.verma40@example.com
+ORD1337,Amit Sharma,Female,18.0,21-Nov-2023,Bengaluru,clothing,4.0,199.0,796.0,credit card,amit.sharma37@example.com
+ORD1236,Vikram Nair,M,28.0,07/03/2024,Pune,Home & Kitchen,1.0,1499.0,1499.0,cash,vikram.nair36@example.com
+ORD1207,Amit Sharma,Female,30.0,2024-03-16,Delhi,Electronics,1.0,1499.0,1499.0,Cash,invalid_email
+ORD1212,Vikram Nair,,35.0,2023-03-23,MUMBAI,Home & Kitchen,4.0,4999.0,19996.0,Debit Card,vikram.nair12@example.com
+ORD1295,Amit  Sharma,male,18.0,28/03/2023,delhi,books,2.0,499.0,9980.0,UPI,amit..sharma45@example.com
+ORD1513,Anita Rao,Female,30.0,18/03/2024,Delhi,Books,2.0,1999.0,3998.0,credit card,anita.rao13@example.com
+ORD1251,Amit Sharma,M,18.0,2023-12-30,Bangalore,,2.0,499.0,998.0,upi,amit.sharma1@example.com
+ORD1371,Sara Khan,Male,22.0,2024-01-04,Mumbai,Electronics,-2.0,499.0,-998.0,Debit Card,sara.khan21@example.com
+ORD1455,Vikram Nair,Male,30.0,05-Jan-2023,Mumbai,ELECTRONICS,5.0,199.0,995.0,credit card,vikram.nair5@example.com
+ORD1117,Riya Gupta,Male,35.0,not_a_date,Delhi,electronics,1.0,1999.0,1999.0,cash,riya.gupta17@example.com
+ORD1303,Sara Khan,Female,22.0,14/11/2023,PUNE,Books,4.0,4999.0,19996.0,credit card,sara.khan3@example.com
+ORD1350,Amit  Sharma,M,55.0,03-10-2024,Delhi,Electronics,2.0,499.0,998.0,upi,amit..sharma0@example.com
+ORD1269,Amit Sharma,Male,35.0,01-30-2023,Bengaluru,clothing,1.0,499.0,-499.0,upi,amit.sharma19@example.com
+ORD1445,John Doe,F,30.0,05-04-2023,mumbai,Electronics,10.0,999.0,9990.0,upi,john.doe45@example.com
+ORD1201,Sara Khan,M,45.0,2023-06-01,Delhi,books,3.0,1499.0,4497.0,Credit Card,sara.khan1@example.com
+ORD1161,Sneha Patel,,40.0,05/04/2024,Delhi,,10.0,999.0,9990.0,,invalid_email
+ORD1043,Rahul Verma,male,28.0,07-22-2023,MUMBAI,ELECTRONICS,2.0,1499.0,2998.0,Net Banking,rahul.verma43@example.com
+ORD1217,Amit Sharma,Female,,2023-03-02,Pune,Clothing,5.0,499.0,2495.0,Debit Card,amit.sharma17@example.com
+ORD1401,Michael Lee,Female,45.0,06/04/2024,Bangalore,ELECTRONICS,4.0,500000.0,2000000.0,,michael.lee1@example.com
+ORD1190,Rahul Verma,male,35.0,19-Mar-2023,Pune,home & kitchen,1.0,299.0,299.0,UPI,rahul.verma40@example.com
+ORD1309,Amit  Sharma,female,18.0,2024-03-31,Delhi,Clothing,3.0,299.0,897.0,Credit Card,amit..sharma9@example.com
+ORD1259,Amit  Sharma,M,18.0,28-Feb-2024,PUNE,books,1.0,1499.0,1499.0,UPI,amit..sharma9@example.com
+ORD1105,priya singh,Female,35.0,,mumbai,clothing,1.0,499.0,499.0,credit card,priya.singh5@example.com
+ORD1053,priya singh,Female,30.0,12-28-2023,PUNE,,2.0,999.0,1998.0,credit card,priya.singh3@example.com
+ORD1389,Sara Khan,F,40.0,07/07/2023,Mumbai,ELECTRONICS,,4999.0,,,invalid_email
+ORD1001,Sneha Patel,Female,28.0,21/03/2023,chennai,Sports,2.0,,,cash,sneha.patel1@example.com
+ORD1501,John Doe,Female,35.0,03-10-2023,Chennai,Home & Kitchen,3.0,999.0,2997.0,Debit Card,john.doe1@example.com
+ORD1359,Sneha Patel,Male,28.0,03-05-2023,Bangalore,Home & Kitchen,3.0,499.0,1497.0,Credit Card,sneha.patel9@example.com
+ORD1049,Vikram Nair,F,45.0,17-Dec-2023,Chennai,clothing,4.0,299.0,1196.0,upi,vikram.nair49@example.com
+ORD1419,Sara Khan,Male,50.0,2023-08-24,MUMBAI,Clothing,4.0,499.0,1996.0,Debit Card,sara.khan19@example.com
+ORD1080,priya singh,,28.0,2023-01-12,Mumbai,Sports,-2.0,499.0,-998.0,UPI,priya.singh30@example.com
+ORD1205,Michael Lee,FEMALE,18.0,24/07/2023,Mumbai,Home & Kitchen,2.0,299.0,598.0,Cash,invalid_email
+ORD1034,Amit  Sharma,Male,40.0,03/03/2024,Delhi,clothing,1.0,999.0,999.0,upi,amit..sharma34@example.com
+ORD1430,Riya Gupta,Female,55.0,2024-04-14,Bengaluru,,10.0,,,Debit Card,riya.gupta30@example.com
+ORD1263,Rahul Verma,F,200.0,2023-08-15,Mumbai,clothing,5.0,199.0,995.0,Credit Card,rahul.verma13@example.com
+ORD1427,Anita Rao,Female,40.0,2023-08-15,Bangalore,Sports,2.0,1499.0,2998.0,credit card,anita.rao27@example.com
+ORD1454,Rahul Verma,Male,28.0,03/05/2024,Pune,Books,1.0,499.0,-499.0,Cash,rahul.verma4@example.com
+ORD1443,Amit Sharma,Male,35.0,28-Feb-2023,Mumbai,Home & Kitchen,2.0,,,upi,amit.sharma43@example.com
+ORD1366,Anita Rao,,35.0,08-04-2023,Bangalore,home & kitchen,1.0,299.0,299.0,UPI,anita.rao16@example.com
+ORD1091,John Doe,male,22.0,23/05/2023,delhi,Home & Kitchen,5.0,499.0,2495.0,,john.doe41@example.com
+ORD1339,Amit  Sharma,Male,30.0,,delhi,electronics,3.0,299.0,897.0,,amit..sharma39@example.com
+ORD1513,Anita Rao,Female,30.0,18/03/2024,Delhi,Books,2.0,1999.0,3998.0,credit card,anita.rao13@example.com
+ORD1052,Michael Lee,Female,,20/09/2023,,Sports,1.0,499.0,499.0,Cash,michael.lee2@example.com
+ORD1345,Anita Rao,F,28.0,28/03/2023,Bangalore,Books,3.0,199.0,5970.0,Cash,anita.rao45@example.com
+ORD1264,Rahul Verma,Female,22.0,22-May-2023,PUNE,Sports,2.0,4999.0,9998.0,UPI,rahul.verma14@example.com
+ORD1241,Amit  Sharma,F,30.0,11-Apr-2023,PUNE,,4.0,199.0,796.0,Debit Card,amit..sharma41@example.com
+ORD1013,Sneha Patel,MALE,35.0,2023-10-12,Mumbai,Sports,5.0,1999.0,9995.0,credit card,sneha.patel13@example.com
+ORD1315,Sneha Patel,male,45.0,05-27-2023,mumbai,Home & Kitchen,2.0,199.0,398.0,Net Banking,sneha.patel15@example.com
+ORD1088,Sara Khan,,28.0,09-15-2023,Mumbai,Clothing,3.0,499.0,1497.0,Credit Card,invalid_email
+ORD1387,Rahul Verma,F,25.0,03/05/2023,Pune,clothing,4.0,1499.0,-5996.0,upi,rahul.verma37@example.com
+ORD1273,Sara Khan,,35.0,2024-04-12,Chennai,home & kitchen,4.0,999.0,3996.0,upi,sara.khan23@example.com
+ORD1166,priya singh,Female,35.0,24-Mar-2024,,Clothing,3.0,500000.0,1500000.0,Credit Card,priya.singh16@example.com
+ORD1328,Sneha Patel,Female,30.0,02/05/2023,,ELECTRONICS,1.0,499.0,499.0,Credit Card,sneha.patel28@example.com
+ORD1137,Rahul Verma,,40.0,11-10-2023,chennai,clothing,1.0,199.0,199.0,upi,rahul.verma37@example.com
+ORD1134,Sara Khan,F,40.0,11-Apr-2023,mumbai,Clothing,1.0,999.0,999.0,,sara.khan34@example.com
+ORD1306,Amit Sharma,M,50.0,02-10-2023,Bengaluru,home & kitchen,1.0,499.0,499.0,Debit Card,amit.sharma6@example.com
+ORD1484,John Doe,Female,30.0,2024-04-12,chennai,,4.0,999.0,3996.0,Net Banking,john.doe34@example.com
+ORD1218,Sara Khan,Male,45.0,06-18-2023,Bengaluru,electronics,2.0,1999.0,3998.0,Credit Card,sara.khan18@example.com
+ORD1504,Riya Gupta,M,30.0,2024-02-26,mumbai,Electronics,2.0,1499.0,2998.0,UPI,riya.gupta4@example.com
+ORD1319,Michael Lee,Male,25.0,07-29-2023,Pune,Home & Kitchen,3.0,4999.0,14997.0,credit card,michael.lee19@example.com
+ORD1243,Anita Rao,F,45.0,10-Jan-2024,chennai,Clothing,5.0,4999.0,24995.0,Net Banking,anita.rao43@example.com
+ORD1189,Michael Lee,Male,30.0,08-28-2023,MUMBAI,,2.0,1999.0,3998.0,Net Banking,michael.lee39@example.com
+ORD1475,John Doe,,50.0,03-01-2024,Pune,books,2.0,299.0,598.0,cash,john.doe25@example.com
+ORD1510,Vikram Nair,male,22.0,09-Jan-2024,Chennai,clothing,2.0,9999.0,19998.0,upi,vikram.nair10@example.com
+ORD1058,John Doe,,40.0,19-Jan-2023,Delhi,books,5.0,1999.0,9995.0,credit card,john.doe8@example.com
+ORD1474,priya singh,Female,30.0,15-Mar-2023,PUNE,books,10.0,199.0,-1990.0,Cash,priya.singh24@example.com
+ORD1252,Michael Lee,M,50.0,11-May-2023,Delhi,home & kitchen,2.0,499.0,998.0,credit card,michael.lee2@example.com
+ORD1021,priya singh,M,35.0,30-Oct-2023,Delhi,Books,,1999.0,,Cash,priya.singh21@example.com
+ORD1313,Anita Rao,,25.0,24-Jun-2023,delhi,Clothing,,1499.0,,upi,anita.rao13@example.com
+ORD1459,priya singh,Male,18.0,29/07/2023,Mumbai,Sports,3.0,1999.0,5997.0,cash,priya.singh9@example.com
+ORD1160,Amit  Sharma,Female,40.0,04-05-2023,Bengaluru,ELECTRONICS,2.0,1499.0,2998.0,UPI,amit..sharma10@example.com
+ORD1276,priya singh,Female,35.0,13-Nov-2023,Bengaluru,Sports,1.0,499.0,499.0,credit card,priya.singh26@example.com
+ORD1191,Vikram Nair,male,28.0,2024-02-04,chennai,Home & Kitchen,5.0,199.0,995.0,Debit Card,
+ORD1385,Anita Rao,M,25.0,21-Dec-2023,Bengaluru,Home & Kitchen,1.0,299.0,299.0,upi,anita.rao35@example.com
+ORD1413,Riya Gupta,FEMALE,45.0,02-09-2024,PUNE,Home & Kitchen,1.0,999.0,999.0,Cash,riya.gupta13@example.com
+ORD1491,priya singh,Male,28.0,07-07-2023,chennai,clothing,,199.0,,,priya.singh41@example.com
+ORD1343,Anita Rao,F,35.0,2024-02-03,delhi,electronics,2.0,199.0,3980.0,Cash,anita.rao43@example.com
+ORD1308,Sneha Patel,,28.0,01-Jan-2023,Chennai,Clothing,5.0,299.0,1495.0,,sneha.patel8@example.com
+ORD1130,Sara Khan,Male,35.0,19-Mar-2024,delhi,,3.0,199.0,597.0,UPI,sara.khan30@example.com
+ORD1099,Amit Sharma,F,-1.0,17/11/2023,mumbai,Electronics,3.0,,,credit card,amit.sharma49@example.com
+ORD1372,Amit Sharma,M,25.0,10-21-2023,Pune,Electronics,4.0,299.0,1196.0,,amit.sharma22@example.com
+ORD1087,Michael Lee,Female,30.0,31/05/2023,,clothing,1.0,499.0,499.0,Cash,michael.lee37@example.com
+ORD1458,Priya Singh,,30.0,28/03/2024,Pune,Clothing,10.0,299.0,2990.0,,priya.singh8@example.com
+ORD1330,John Doe,Male,35.0,03-04-2023,Bangalore,Electronics,,499.0,,Net Banking,john.doe30@example.com
+ORD1214,Rahul Verma,,55.0,19-Jan-2024,Pune,electronics,1.0,1499.0,1499.0,credit card,invalid_email
+ORD1466,Riya Gupta,male,22.0,30/03/2023,Mumbai,books,2.0,500000.0,1000000.0,cash,riya.gupta16@example.com
+ORD1121,priya singh,,18.0,2023-08-01,chennai,Electronics,1.0,999.0,999.0,upi,priya.singh21@example.com
+ORD1020,Sara Khan,Male,,18/02/2024,Pune,electronics,3.0,,,Credit Card,
+ORD1071,Sneha Patel,FEMALE,22.0,01-May-2024,MUMBAI,electronics,1.0,1499.0,1499.0,upi,sneha.patel21@example.com
+ORD1106,Sara Khan,male,25.0,10-May-2023,Bangalore,Books,1.0,9999.0,9999.0,,sara.khan6@example.com
+ORD1270,Sara Khan,Female,55.0,08-Oct-2023,MUMBAI,Clothing,1.0,1999.0,1999.0,Cash,sara.khan20@example.com
+ORD1435,Amit Sharma,,60.0,14-Apr-2023,chennai,Sports,4.0,1999.0,7996.0,cash,amit.sharma35@example.com
+ORD1102,Michael Lee,F,25.0,2024-03-27,Bengaluru,Home & Kitchen,5.0,299.0,1495.0,Net Banking,michael.lee2@example.com

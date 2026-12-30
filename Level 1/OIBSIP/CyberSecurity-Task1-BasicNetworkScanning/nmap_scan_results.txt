@@ -1,0 +1,78 @@
+NMAP SCAN RESULTS (TEMPLATE)
+=============================
+
+Status: TEMPLATE - NOT REAL SCAN OUTPUT
+Operator: <your name>
+Date: <YYYY-MM-DD>
+Authorized target: <local VM IP or hostname you own>
+Environment: <e.g., Kali Linux VM scanning Ubuntu VM on host-only network>
+Nmap version: <run: nmap --version>
+
+Ethics confirmation:
+- I scanned only a system I own/control.
+- I did not scan external or production systems.
+
+------------------------------------------------------------
+1) BASIC SCAN
+Command:
+nmap <TARGET_IP>
+
+Observed output:
+<paste actual output here>
+
+Summary:
+- Host up/down:
+- Open ports found:
+- Notes:
+
+------------------------------------------------------------
+2) SERVICE VERSION SCAN
+Command:
+nmap -sV <TARGET_IP>
+
+Observed output:
+<paste actual output here>
+
+Summary:
+- Services identified:
+- Versions identified:
+- Notes:
+
+------------------------------------------------------------
+3) OS DETECTION SCAN
+Command:
+sudo nmap -O <TARGET_IP>
+
+Observed output:
+<paste actual output here>
+
+Summary:
+- OS guess:
+- Confidence/notes:
+- Reason OS detection may be inconclusive:
+
+------------------------------------------------------------
+4) OPEN PORTS AND SERVICE ANALYSIS
+Complete this table based on your actual scan.
+
+| Port/Proto | State | Service | Version (if known) | What the service does | Security risk / recommendation |
+|---|---|---|---|---|---|
+| 22/tcp | open | ssh | <version> | Remote administration over encrypted channel | Restrict access, use keys, disable password/root login, patch. |
+| 80/tcp | open | http | <version> | Serves web content over unencrypted HTTP | Expose only if needed; enforce HTTPS; patch web stack; harden app. |
+| <add rows> |  |  |  |  |  |
+
+------------------------------------------------------------
+5) SCREENSHOT EVIDENCE (local files)
+- screenshots/01-nmap-basic.png
+- screenshots/02-nmap-service-version.png
+- screenshots/03-nmap-os-detection.png
+
+------------------------------------------------------------
+6) OVERALL FINDINGS
+- Total open ports:
+- Highest-risk service observed:
+- Recommended next actions:
+  1. Close unused ports/services.
+  2. Patch identified service versions.
+  3. Restrict management ports with firewall rules.
+  4. Re-scan after remediation.

@@ -1,0 +1,1 @@
+Place screenshots captured from your local Linux VM here: ufw status verbose output, blocked-traffic test evidence, and /var/log/ufw.log excerpt. Do not fabricate screenshots.

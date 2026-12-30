@@ -1,0 +1,8 @@
+﻿<resources>
+    <color name="primary">#0B6E4F</color>
+    <color name="primary_dark">#084C37</color>
+    <color name="white">#FFFFFF</color>
+    <color name="text_primary">#1F2933</color>
+    <color name="text_secondary">#52606D</color>
+    <color name="result_bg">#E8F5F1</color>
+</resources>

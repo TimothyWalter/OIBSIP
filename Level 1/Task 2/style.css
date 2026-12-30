@@ -1,0 +1,79 @@
+.site-header {
+  background-color: lightblue;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.header-text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.profile-frame {
+  position: relative;
+  width: 112px;
+  height: 112px;
+  flex: 0 0 112px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  padding: 5px;
+  background: linear-gradient(135deg, #ffffff 0%, #bfe8ff 32%, #4da8d9 65%, #ffffff 100%);
+  box-shadow:
+    0 12px 28px rgba(27, 104, 150, 0.28),
+    0 3px 8px rgba(255, 255, 255, 0.95) inset,
+    0 -3px 8px rgba(38, 130, 181, 0.35) inset;
+  overflow: hidden;
+}
+
+.profile-frame::before {
+  content: "";
+  position: absolute;
+  z-index: 2;
+  top: 8px;
+  left: 18px;
+  width: 76px;
+  height: 38px;
+  border-radius: 50%;
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.88), rgba(255, 255, 255, 0.05));
+  transform: rotate(-18deg);
+  pointer-events: none;
+}
+
+.profile-frame::after {
+  content: "";
+  position: absolute;
+  z-index: 2;
+  inset: 5px;
+  border: 1px solid rgba(255, 255, 255, 0.75);
+  border-radius: 50%;
+  box-shadow:
+    0 0 12px rgba(255, 255, 255, 0.65) inset,
+    0 5px 14px rgba(18, 91, 133, 0.18);
+  pointer-events: none;
+}
+
+.profile-image {
+  display: block;
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  object-position: center 18%;
+  border: 2px solid rgba(255, 255, 255, 0.95);
+  filter: saturate(1.08) contrast(1.03);
+}
+
+nav ul {
+  display: flex;
+  gap: 15px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav {
+  margin-left: auto;
+}
